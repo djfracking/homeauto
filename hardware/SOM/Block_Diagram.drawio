@@ -1,0 +1,43 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="wxH7rKj2LumBrZyu8Yvf">
+    <mxGraphModel dx="1242" dy="1987" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="MCU" vertex="1">
+          <mxGeometry height="60" width="120" x="800" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="EEPROM" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="WIFI&lt;div&gt;PHY&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="+5V5" vertex="1">
+          <mxGeometry height="60" width="120" x="1410" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-5" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1300" y="640" as="sourcePoint" />
+            <mxPoint x="1300" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="+3V3" vertex="1">
+          <mxGeometry height="60" width="120" x="1070" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="7xSKzdSt5vKynZtCo8kH-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Core Voltages" vertex="1">
+          <mxGeometry height="60" width="120" x="1070" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="7xSKzdSt5vKynZtCo8kH-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="I2C" vertex="1">
+          <mxGeometry height="60" width="120" x="1080" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="7xSKzdSt5vKynZtCo8kH-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="SPI" vertex="1">
+          <mxGeometry height="60" width="120" x="1080" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="7xSKzdSt5vKynZtCo8kH-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="RMII" vertex="1">
+          <mxGeometry height="60" width="120" x="1080" y="680" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

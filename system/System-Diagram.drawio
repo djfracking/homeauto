@@ -1,0 +1,73 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="wxH7rKj2LumBrZyu8Yvf">
+    <mxGraphModel dx="1490" dy="2384" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Fn4MVBdfr0iSWLyg7_C_-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Local Server" vertex="1">
+          <mxGeometry height="80" width="130" x="480" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Router" vertex="1">
+          <mxGeometry height="80" width="130" x="280" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Browser" vertex="1">
+          <mxGeometry height="80" width="130" x="80" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Web Application" vertex="1">
+          <mxGeometry height="80" width="80" x="40" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Phone App" vertex="1">
+          <mxGeometry height="80" width="130" x="80" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Hardware" vertex="1">
+          <mxGeometry height="80" width="80" x="40" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="NAS" vertex="1">
+          <mxGeometry height="80" width="130" x="350" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Media Player" vertex="1">
+          <mxGeometry height="80" width="130" x="600" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Fridge" vertex="1">
+          <mxGeometry height="80" width="120" x="670" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Camera" vertex="1">
+          <mxGeometry height="80" width="120" x="750" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Light Switch" vertex="1">
+          <mxGeometry height="80" width="120" x="1140" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Thermostat" vertex="1">
+          <mxGeometry height="80" width="120" x="1140" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Motion Sensing" vertex="1">
+          <mxGeometry height="80" width="120" x="880" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Oven" vertex="1">
+          <mxGeometry height="80" width="120" x="830" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Door Bell" vertex="1">
+          <mxGeometry height="80" width="120" x="640" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Wall calendar" vertex="1">
+          <mxGeometry height="80" width="120" x="1300" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Water control" vertex="1">
+          <mxGeometry height="80" width="120" x="1420" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Power monitoring" vertex="1">
+          <mxGeometry height="80" width="120" x="1430" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Door locks" vertex="1">
+          <mxGeometry height="80" width="120" x="1300" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Tablet" vertex="1">
+          <mxGeometry height="80" width="130" x="80" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="vo8kMkozYc9T51LTbMzS-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Weather Pad" vertex="1">
+          <mxGeometry height="80" width="120" x="1300" y="730" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,34 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="wxH7rKj2LumBrZyu8Yvf">
+    <mxGraphModel dx="1064" dy="2803" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="MCU" vertex="1">
+          <mxGeometry height="60" width="120" x="800" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="EEPROM" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="WIFI&lt;div&gt;PHY&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="5V5" vertex="1">
+          <mxGeometry height="60" width="120" x="1410" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-5" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1300" y="640" as="sourcePoint" />
+            <mxPoint x="1300" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="3V3" vertex="1">
+          <mxGeometry height="60" width="120" x="1410" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="-R7cLU27Q8W-3TeoIC6M-7" parent="1" style="shape=stencil(fZbdcgIhDIWfZm8zQAg/17Z9j85U606tdqz9e/tmZ0c0uJ47xP0I5JwEBl59bp8/1kNwn6fj4W39M76ctgM/DCGM++36OJ50NPDjwKvN4bh+PR6+9i/z74/n6ctp9H74nlb4nbmSKZeJCu5vngmZ6jzzNAO7cX8FVKEsBuBKrgKg9oAE8gkCbLeUhEoEQKSUDZDLeWYRKIl8MEDRmHwfyBrBG6Amyu4+kDxxMoB3jhwgYu7TVAsVkFcWCs4CTBEoF4RctKeOxHIf8IXYpikHikAIf+MNUW94AGSSaoAoFIE3AlOyeWU+p2E5S9yfQZcQILVuQOwZdJNoS9Ls3wA5u2XZTIHECqeJ9kDpSaauRiNVcAY1QhdBzeLBli5WazpkSsBLV25uRaqWRyFawTQzRRIQYirJzq5atkBqLfouwqUxLBepthWb10vrWZY6UOAeyKCCtDV625mm9gmUC4Wc3VLJMMIE1BsA2FW9JraVlQB7n3c9oMKhCLEvIM1zBPZ25/umNQ1tVEC2G+fFCC8g398O2hNQuQlVu752DBfA+q0ptnqO5JFmeuIuo9DY7KjY71UxdJV4EntifPWorW++R/dC4t7V3DlIB5cHx2bc7eb3yvX//QNFp+bHDT/+Aw==);lineShape=1;strokeColor=default;" value="" vertex="1">
+          <mxGeometry height="6.664623166224634" width="6.67505681730745" x="1151.9739179725102" y="-6.563570790284757" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
